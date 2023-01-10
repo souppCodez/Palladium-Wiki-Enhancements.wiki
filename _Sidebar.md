@@ -6,3 +6,4 @@
 **Basics**
 * [Powers](Powers)
 * [Render Layers](Render-Layers)
+* [Scripts](Scripts)
