@@ -1,0 +1,37 @@
+# Setup
+
+Scripts allow you to use the Javascript programming language to execute code from events that happen in-game. For example, you can grant the player a diamond every time they break a block. To create a script you simply create a `.js` file in the `data/<namspace>/palladium/powers/` folder. For example, your file might be `data/my-cool-addonpack/palladium/powers/cool-power.js`. It's useful to know a little Javascript but it is not a requirement.
+
+## Example 
+
+```
+ItemEvents.rightClicked((event) => {
+
+  // Show player's SUPERPOWER [when rightclicking bread]
+  if (event.getItem().getId() === 'minecraft:bread') {
+    event.player.tell('Current Superpower: ' + event.player.data.powers.getSuperpower());
+  }
+
+  // Show all of player's powers (superpower, suit, etc.) [when rightclicking glow berries]
+  if (event.getItem().getId() === 'minecraft:glow_berries') {
+    event.player.tell('Current Powers:');
+    event.player.data.powers.getPowers().forEach(element => {
+      event.player.tell(' - ' + element);
+    });
+  }
+
+  // Show ALL AVAILABLE powers [when rightclicking rabbit stew]
+  else if (event.getItem().getId() === 'minecraft:rabbit_stew') {
+    event.player.tell('All Powers:');
+    event.level.data.powers.getPowers().forEach(element => {
+      event.player.tell(' - ' + element);
+    });
+  }
+
+  // Swing arm [when rightclicking bone]
+  else if (event.getItem().getId() === 'minecraft:bone') {
+    palladium.swingArm(event.player, event.getHand());
+  }
+});
+```
+TIP: Comments in Javascript code have a `//` in front of them!
