@@ -4,7 +4,7 @@ Scripts are not a part of Palladium but rather a part of KubeJS. Palladium adds 
 
 ## Example 
 Here's an example of what you can do with KubeJS scripts. If you would like to learn more, I recommend checking out their [wiki v1](https://mods.latvian.dev/books/kubejs) and [wiki v2](https://kubejs.com/wiki/).
-```
+```js
 ItemEvents.rightClicked((event) => {
 
   // Show player's SUPERPOWER [when rightclicking bread]
