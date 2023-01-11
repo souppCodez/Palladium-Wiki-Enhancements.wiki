@@ -7,5 +7,5 @@
 * [Powers](Powers)
 * [Render Layers](Render-Layers)
 
-**Scripts**
+**KubeJS Scripts**
 * [Basics](Scripts-Basics)
