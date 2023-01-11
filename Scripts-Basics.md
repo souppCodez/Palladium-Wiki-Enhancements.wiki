@@ -3,7 +3,7 @@
 Scripts are not a part of Palladium but rather a part of KubeJS. Palladium adds a lot of compatibility features. KubeJS scripts allow you to use the Javascript programming language to execute code from events that happen in-game. For example, you can grant the player a diamond every time they break a block. To create a script you simply create a `.js` file in the `data/<namspace>/palladium/powers/` folder. For example, your file might be `data/my-cool-addonpack/palladium/powers/cool-power.js`. It's helpful to know a little Javascript but it is not a requirement. As mentioned in the [introduction](Getting-Started), scripts placed in the `data` folder are part of the datapack. If you want it to be part of the addon, make sure you place the script in the `addon/<namspace>/palladium/powers/` folder.
 
 ## Example 
-
+Here's an example of what you can do with KubeJS scripts. If you would like to learn more, I recommend checking out their [docs](https://kubejs.com/wiki/) and [wiki](https://mods.latvian.dev/books/kubejs).
 ```
 ItemEvents.rightClicked((event) => {
 
