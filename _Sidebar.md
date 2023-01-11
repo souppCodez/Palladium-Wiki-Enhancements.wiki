@@ -9,3 +9,8 @@
 
 **KubeJS Scripts**
 * [Basics](Scripts-Basics)
+* [Custom Abilities](Custom-Abilities)
+* [Custom Conditions](Custom-Conditions)
+* [Custom HUDs](Custom-HUDs)
+* [Custom Animations](Custom-Animations)
+* [Useful Functions](Useful-Functions)
