@@ -4,6 +4,7 @@ This page of the wiki will show you how to make a custom ability. Custom abiliti
 2. Add the code to register the ability.
 ```js
 StartupEvents.registry('palladium:abilities', (event) => {
+    // ID of the condition will be: 'kubejs:mycoolpack/mycoolability'
 	event.create('mycoolpack/mycoolability')
 });
 ```
