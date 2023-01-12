@@ -40,5 +40,5 @@ ItemEvents.rightClicked((event) => {
   }
 });
 ```
-TIP: Comments in Javascript code have a `//` in front of them!
+TIP: Comments in Javascript code have a `//` in front of them!<br>
 TIP: Since this is a server/world script, it's placed in `data/<namespace>/kubejs_scripts`.
