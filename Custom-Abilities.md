@@ -1,6 +1,6 @@
 This page of the wiki will show you how to make a custom ability. Custom abilities are made using KubeJS scripts. 
 
-1. Make a file in the scripts directory.
+1. Make a file in the addon scripts directory.
 2. Add the code to register the ability.
 ```js
 StartupEvents.registry('palladium:abilities', (event) => {
