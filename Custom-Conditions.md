@@ -14,7 +14,7 @@ StartupEvents.registry('palladium:condition_serializer', (event) => {
 	event.create('mycoolpack/mycoolcondition')
 
 	// Handler for the condition, in this case, the condition will be fulfilled when the entity is crouching
-	.handler((entity) => {
+	.test((entity) => {
 		return entity.isCrouching();
 	});
 
