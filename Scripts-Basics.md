@@ -1,6 +1,6 @@
 # Setup
 
-Scripts are not a part of Palladium but rather a part of KubeJS. Palladium adds a lot of compatibility features. KubeJS scripts allow you to use the Javascript programming language to execute code from events that happen in-game. For example, you can grant the player a diamond every time they break a block. To create a script you simply create a `.js` file in the `data/<namspace>/palladium/kubejs_scripts/` folder. For example, your file might be `data/my-cool-addonpack/palladium/kubejs_scripts/cool-power.js`. It's helpful to know a little Javascript but it is not a requirement. As mentioned in the [introduction](Getting-Started), scripts placed in the `data` folder are part of the datapack. If you want it to be part of the addon, make sure you place the script in the `addon/<namspace>/palladium/kubejs_scripts/` folder.
+Scripts are not a part of Palladium but rather a part of KubeJS. Palladium adds a lot of compatibility features. KubeJS scripts allow you to use the Javascript programming language to execute code from events that happen in-game. For example, you can grant players a diamond every time they break a block. It's helpful to know a little Javascript but it is not a requirement. KubeJS has three types of scripts startup, server/world & client.
 
 | Script Types | Reload Method                         | Content                                                     | Folder Structure                    |
 |--------------|---------------------------------------|-------------------------------------------------------------|-------------------------------------|
@@ -41,3 +41,4 @@ ItemEvents.rightClicked((event) => {
 });
 ```
 TIP: Comments in Javascript code have a `//` in front of them!
+TIP: Since this is a server/world script, it's placed in `data/<namespace>/kubejs_scripts`.
