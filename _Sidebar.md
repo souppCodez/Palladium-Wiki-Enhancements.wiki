@@ -3,6 +3,8 @@
 
 [Getting Started](Getting-Started)
 
+[FAQ](FAQ)
+
 **Basics**
 * [Powers](Powers)
 * [Render Layers](Render-Layers)
