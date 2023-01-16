@@ -8,6 +8,7 @@
 **Basics**
 * [Powers](Powers)
 * [Render Layers](Render-Layers)
+* [Loot Tables](Loot-Table-Modifications)
 
 **KubeJS Scripts**
 * [Basics](Scripts-Basics)
